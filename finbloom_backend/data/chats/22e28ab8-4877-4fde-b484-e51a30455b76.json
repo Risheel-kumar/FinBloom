@@ -1,0 +1,108 @@
+[
+  {
+    "thread_id": "inbox",
+    "title": "hey",
+    "messages": [
+      {
+        "id": "09b79ed6-bd1f-4a8b-b7fc-1103ff7e4f67",
+        "sender": "user",
+        "text": "hi",
+        "timestamp": "2025-11-12T18:15:32.779074",
+        "sources": []
+      },
+      {
+        "id": "1762971332886",
+        "sender": "ai",
+        "text": "I received your message: \"hi\". (This is a local fallback response. Replace services/finbloom_agent.py to call your real FinBloom Router.)",
+        "timestamp": "2025-11-12T18:15:32.886894",
+        "sources": []
+      },
+      {
+        "id": "fb45114c-0090-49a5-8ac7-9ab81662676a",
+        "sender": "user",
+        "text": "Hey",
+        "timestamp": "2025-11-12T18:16:25.818410",
+        "sources": []
+      },
+      {
+        "id": "1762971385921",
+        "sender": "ai",
+        "text": "I received your message: \"Hey\". (This is a local fallback response. Replace services/finbloom_agent.py to call your real FinBloom Router.)",
+        "timestamp": "2025-11-12T18:16:25.921197",
+        "sources": []
+      },
+      {
+        "id": "b1e7d21f-260a-48d1-925d-a1f5717a2adf",
+        "sender": "user",
+        "text": "hey",
+        "timestamp": "2025-11-12T18:25:38.344102",
+        "sources": []
+      },
+      {
+        "id": "1762971938354",
+        "sender": "ai",
+        "text": "⚠️ FinBloom Agent not available.",
+        "timestamp": "2025-11-12T18:25:38.354225",
+        "sources": []
+      },
+      {
+        "id": "6ca849b9-53b6-46ad-8888-faf95b44cdaa",
+        "sender": "user",
+        "text": "hey",
+        "timestamp": "2025-11-12T18:27:11.222497",
+        "sources": []
+      },
+      {
+        "id": "1762972031923",
+        "sender": "ai",
+        "text": "⚠️ Agent crashed: 404 models/local-agent is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.",
+        "timestamp": "2025-11-12T18:27:11.923612",
+        "sources": []
+      },
+      {
+        "id": "2d6afe67-d945-45ef-8a33-f7307c29b795",
+        "sender": "user",
+        "text": "hey",
+        "timestamp": "2025-11-12T18:34:58.520950",
+        "sources": []
+      },
+      {
+        "id": "1762972498523",
+        "sender": "ai",
+        "text": "💡 Your query 'hey' was categorized as *general*.\nNo specific numerical or news data found for **Unknown**.\nTry asking about a company’s performance or latest news.",
+        "timestamp": "2025-11-12T18:34:58.523952",
+        "sources": []
+      },
+      {
+        "id": "97f49112-97aa-46a9-936c-a5a686878bec",
+        "sender": "user",
+        "text": "hey",
+        "timestamp": "2025-11-12T18:37:26.125438",
+        "sources": []
+      },
+      {
+        "id": "1762972646132",
+        "sender": "ai",
+        "text": "💡 Your query 'hey' was categorized as *general*.\nNo specific numerical or news data found for **Unknown**.\nTry asking about a company’s performance or latest news.",
+        "timestamp": "2025-11-12T18:37:26.132454",
+        "sources": []
+      },
+      {
+        "id": "59b8cb5e-7a18-4b95-8f2c-806f5603c0d6",
+        "sender": "user",
+        "text": "hey",
+        "timestamp": "2025-11-12T18:38:09.407067",
+        "sources": []
+      },
+      {
+        "id": "1762972689414",
+        "sender": "ai",
+        "text": "💡 Your query 'hey' was categorized as *general*.\nNo specific numerical or news data found for **Unknown**.\nTry asking about a company’s performance or latest news.",
+        "timestamp": "2025-11-12T18:38:09.414065",
+        "sources": []
+      }
+    ],
+    "lastMessage": "💡 Your query 'hey' was categorized as *general*.\nNo specific numerical or news data found for **Unknown**.\nTry asking ab",
+    "timestamp": "2025-11-12T18:38:09.414065"
+  }
+]

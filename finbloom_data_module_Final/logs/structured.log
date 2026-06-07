@@ -1,0 +1,479 @@
+[DB] Recreating tables...
+[DB] Tables recreated successfully.
+[Scheduler] Starting jobs...
+[BSE] Loaded 5066 companies.
+[Scheduler]  Running immediate fetch to verify system...
+[BSE] Loaded 5066 companies.
+[CSV] ✅ Updated ABB India Limited (500002) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500002_ABB_India_Limited.csv
+[CSV] ✅ Updated AEGIS LOGISTICS LTD. (500003) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500003_AEGIS_LOGISTICS_LTD..csv
+[CSV] ✅ Updated AMARA RAJA BATTERIES LTD. (500008) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500008_AMARA_RAJA_BATTERIES_LTD..csv
+[CSV] ✅ Updated AMBALAL SARABHAI ENTERPRISES LTD. (500009) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500009_AMBALAL_SARABHAI_ENTERPRISES_LTD..csv
+[BSE ERROR] Failed HOUSING DEVELOPMENT FINANCE CORP.LTD. (500010): Inactive stock
+[CSV] ✅ Updated ANDHRA PETROCHEMICALS LTD. (500012) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500012_ANDHRA_PETROCHEMICALS_LTD..csv
+[CSV] ✅ Updated ANSAL PROPERTIES & INFRASTRUCTURE LTD. (500013) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500013_ANSAL_PROPERTIES_&_INFRASTRUCTURE_LTD..csv
+[CSV] ✅ Updated Utique Enterprises Ltd (500014) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500014_Utique_Enterprises_Ltd.csv
+[CSV] ✅ Updated ARUNA HOTELS LTD. (500016) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500016_ARUNA_HOTELS_LTD..csv
+[CSV] ✅ Updated BOMBAY DYEING & MFG.CO.LTD. (500020) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500020_BOMBAY_DYEING_&_MFG.CO.LTD..csv
+[CSV] ✅ Updated Asian Hotels (North) Limited (500023) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500023_Asian_Hotels_(North)_Limited.csv
+[BSE ERROR] Failed Assam Company (India) Limited (500024): Inactive stock
+[CSV] ✅ Updated ATUL LTD. (500027) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500027_ATUL_LTD..csv
+[CSV] ✅ Updated ATV PROJECTS INDIA LTD. (500028) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500028_ATV_PROJECTS_INDIA_LTD..csv
+[BSE ERROR] Failed AUTOLITE (INDIA) LTD. (500029): Inactive stock
+[BSE ERROR] Failed AUTORIDERS FINANCE LTD. (500030): Inactive stock
+[CSV] ✅ Updated BAJAJ ELECTRICALS LTD. (500031) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500031_BAJAJ_ELECTRICALS_LTD..csv
+[CSV] ✅ Updated Bajaj Hindusthan Sugar Limited (500032) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500032_Bajaj_Hindusthan_Sugar_Limited.csv
+[CSV] ✅ Updated FORCE MOTORS LTD. (500033) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500033_FORCE_MOTORS_LTD..csv
+[CSV] ✅ Updated Bajaj Finance Limited (500034) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500034_Bajaj_Finance_Limited.csv
+[CSV] ✅ Updated BALRAMPUR CHINI MILLS LTD. (500038) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500038_BALRAMPUR_CHINI_MILLS_LTD..csv
+[CSV] ✅ Updated BANCO PRODUCTS (INDIA) LTD. (500039) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500039_BANCO_PRODUCTS_(INDIA)_LTD..csv
+[CSV] ✅ Updated CENTURY TEXTILES & INDUSTRIES LTD. (500040) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500040_CENTURY_TEXTILES_&_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated BANNARI AMMAN SUGARS LTD. (500041) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500041_BANNARI_AMMAN_SUGARS_LTD..csv
+[CSV] ✅ Updated BASF INDIA LTD. (500042) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500042_BASF_INDIA_LTD..csv
+[CSV] ✅ Updated BATA INDIA LTD. (500043) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500043_BATA_INDIA_LTD..csv
+[BSE ERROR] Failed Best & Crompton Engg.ltd. (500046): Inactive stock
+[CSV] ✅ Updated BEML LTD. (500048) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500048_BEML_LTD..csv
+[CSV] ✅ Updated BHARAT ELECTRONICS LTD. (500049) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500049_BHARAT_ELECTRONICS_LTD..csv
+[BSE ERROR] Failed Bhagawati Gas Limited (500051): Suspended due to Penal reasons,Suspended due to Penal reasons
+[CSV] ✅ Updated BHANSALI ENGINEERING POLYMERS LTD. (500052) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500052_BHANSALI_ENGINEERING_POLYMERS_LTD..csv
+[BSE ERROR] Failed Tata Steel Bsl Ltd (500055): Inactive stock
+[BSE ERROR] Failed ADITYA BIRLA CHEMICALS (INDIA) LTD. (500057): Inactive stock
+[CSV] ✅ Updated BIHAR SPONGE IRON LTD. (500058) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500058_BIHAR_SPONGE_IRON_LTD..csv
+[CSV] ✅ Updated BINANI INDUSTRIES LTD. (500059) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500059_BINANI_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated Birla Cable Ltd (500060) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500060_Birla_Cable_Ltd.csv
+[CSV] ✅ Updated BLUE STAR LTD. (500067) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500067_BLUE_STAR_LTD..csv
+[CSV] ✅ Updated DISA INDIA LTD. (500068) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500068_DISA_INDIA_LTD..csv
+[CSV] ✅ Updated Quest Capital Markets Ltd (500069) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500069_Quest_Capital_Markets_Ltd.csv
+[CSV] ✅ Updated BPL LTD. (500074) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500074_BPL_LTD..csv
+[BSE ERROR] Failed Cable Corporation Of India Ltd. (500077): Inactive stock
+[CSV] ✅ Updated Oriental Aromatics Ltd (500078) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500078_Oriental_Aromatics_Ltd.csv
+[CSV] ✅ Updated CENTURY EXTRUSIONS LTD. (500083) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500083_CENTURY_EXTRUSIONS_LTD..csv
+[CSV] ✅ Updated CESC LTD. (500084) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500084_CESC_LTD..csv
+[CSV] ✅ Updated CHAMBAL FERTILISERS & CHEMICALS LTD. (500085) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500085_CHAMBAL_FERTILISERS_&_CHEMICALS_LTD..csv
+[CSV] ✅ Updated EXIDE INDUSTRIES LTD. (500086) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500086_EXIDE_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated CIPLA LTD. (500087) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500087_CIPLA_LTD..csv
+[CSV] ✅ Updated DIC INDIA LTD. (500089) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500089_DIC_INDIA_LTD..csv
+[CSV] ✅ Updated CRISIL LTD. (500092) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500092_CRISIL_LTD..csv
+[CSV] ✅ Updated CG Power and Industrial Solutions Ltd (500093) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500093_CG_Power_and_Industrial_Solutions_Ltd.csv
+[BSE ERROR] Failed Wyeth Ltd. (500095): Inactive stock
+[CSV] ✅ Updated DABUR INDIA LTD. (500096) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500096_DABUR_INDIA_LTD..csv
+[CSV] ✅ Updated Dalmia Bharat Sugar and Industries Ltd (500097) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500097_Dalmia_Bharat_Sugar_and_Industries_Ltd.csv
+[CSV] ✅ Updated ARVIND LTD. (500101) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500101_ARVIND_LTD..csv
+[BSE ERROR] Failed BALLARPUR INDUSTRIES LTD. (500102): Suspended due to Procedural reasons
+[CSV] ✅ Updated BHARAT HEAVY ELECTRICALS LTD. (500103) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500103_BHARAT_HEAVY_ELECTRICALS_LTD..csv
+[CSV] ✅ Updated HINDUSTAN PETROLEUM CORPORATION LTD. (500104) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500104_HINDUSTAN_PETROLEUM_CORPORATION_LTD..csv
+[CSV] ✅ Updated IFCI LTD. (500106) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500106_IFCI_LTD..csv
+[CSV] ✅ Updated MAHANAGAR TELEPHONE NIGAM LTD. (500108) → D:\projects\FinBloom\finbloom_data_module_Final\data\structured\intraday\500108_MAHANAGAR_TELEPHONE_NIGAM_LTD..csv
+Traceback (most recent call last):
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\Structured\src\main.py", line 9, in <module>
+    main()
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\Structured\src\main.py", line 6, in main
+    start_scheduler()
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\Structured\src\scheduler.py", line 34, in start_scheduler
+    fetch_bse_intraday()  # run now
+    ^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\Structured\src\app\fetchers\bse_fetcher.py", line 83, in fetch_bse_intraday
+    quote = bse.getQuote(code)
+            ^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\bsedata\bse.py", line 62, in getQuote
+    return quote.quote(scripCode)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\bsedata\quote.py", line 36, in quote
+    res = requests.get(baseurl + scripCode, headers=COMMON_REQUEST_HEADERS)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\requests\api.py", line 73, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "D:\projects\FinBloom\Project\finbloom_data_module_Final\.venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rishe\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1378, in getresponse
+    response.begin()
+  File "C:\Users\rishe\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 318, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rishe\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 279, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rishe\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 706, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rishe\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1278, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rishe\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1134, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+[DB] Recreating tables...
+[DB] Tables recreated successfully.
+[Scheduler] Starting jobs...
+[BSE] Loaded 5066 companies.
+[Scheduler]  Running immediate fetch to verify system...
+[BSE] Loaded 5066 companies.
+[CSV] ✅ Updated ABB India Limited (500002) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500002_ABB_India_Limited.csv
+[CSV] ✅ Updated AEGIS LOGISTICS LTD. (500003) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500003_AEGIS_LOGISTICS_LTD..csv
+[CSV] ✅ Updated AMARA RAJA BATTERIES LTD. (500008) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500008_AMARA_RAJA_BATTERIES_LTD..csv
+[CSV] ✅ Updated AMBALAL SARABHAI ENTERPRISES LTD. (500009) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500009_AMBALAL_SARABHAI_ENTERPRISES_LTD..csv
+[BSE ERROR] Failed HOUSING DEVELOPMENT FINANCE CORP.LTD. (500010): Inactive stock
+[CSV] ✅ Updated ANDHRA PETROCHEMICALS LTD. (500012) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500012_ANDHRA_PETROCHEMICALS_LTD..csv
+[CSV] ✅ Updated ANSAL PROPERTIES & INFRASTRUCTURE LTD. (500013) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500013_ANSAL_PROPERTIES_&_INFRASTRUCTURE_LTD..csv
+[CSV] ✅ Updated Utique Enterprises Ltd (500014) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500014_Utique_Enterprises_Ltd.csv
+[CSV] ✅ Updated ARUNA HOTELS LTD. (500016) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500016_ARUNA_HOTELS_LTD..csv
+[CSV] ✅ Updated BOMBAY DYEING & MFG.CO.LTD. (500020) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500020_BOMBAY_DYEING_&_MFG.CO.LTD..csv
+[CSV] ✅ Updated Asian Hotels (North) Limited (500023) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500023_Asian_Hotels_(North)_Limited.csv
+[BSE ERROR] Failed Assam Company (India) Limited (500024): Inactive stock
+[CSV] ✅ Updated ATUL LTD. (500027) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500027_ATUL_LTD..csv
+[CSV] ✅ Updated ATV PROJECTS INDIA LTD. (500028) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500028_ATV_PROJECTS_INDIA_LTD..csv
+[BSE ERROR] Failed AUTOLITE (INDIA) LTD. (500029): Inactive stock
+[BSE ERROR] Failed AUTORIDERS FINANCE LTD. (500030): Inactive stock
+[CSV] ✅ Updated BAJAJ ELECTRICALS LTD. (500031) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500031_BAJAJ_ELECTRICALS_LTD..csv
+[CSV] ✅ Updated Bajaj Hindusthan Sugar Limited (500032) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500032_Bajaj_Hindusthan_Sugar_Limited.csv
+[CSV] ✅ Updated FORCE MOTORS LTD. (500033) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500033_FORCE_MOTORS_LTD..csv
+[CSV] ✅ Updated Bajaj Finance Limited (500034) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500034_Bajaj_Finance_Limited.csv
+[CSV] ✅ Updated BALRAMPUR CHINI MILLS LTD. (500038) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500038_BALRAMPUR_CHINI_MILLS_LTD..csv
+[CSV] ✅ Updated BANCO PRODUCTS (INDIA) LTD. (500039) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500039_BANCO_PRODUCTS_(INDIA)_LTD..csv
+[CSV] ✅ Updated CENTURY TEXTILES & INDUSTRIES LTD. (500040) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500040_CENTURY_TEXTILES_&_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated BANNARI AMMAN SUGARS LTD. (500041) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500041_BANNARI_AMMAN_SUGARS_LTD..csv
+[CSV] ✅ Updated BASF INDIA LTD. (500042) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500042_BASF_INDIA_LTD..csv
+[CSV] ✅ Updated BATA INDIA LTD. (500043) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500043_BATA_INDIA_LTD..csv
+[BSE ERROR] Failed Best & Crompton Engg.ltd. (500046): Inactive stock
+[CSV] ✅ Updated BEML LTD. (500048) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500048_BEML_LTD..csv
+[CSV] ✅ Updated BHARAT ELECTRONICS LTD. (500049) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500049_BHARAT_ELECTRONICS_LTD..csv
+[BSE ERROR] Failed Bhagawati Gas Limited (500051): Suspended due to Penal reasons,Suspended due to Penal reasons
+[CSV] ✅ Updated BHANSALI ENGINEERING POLYMERS LTD. (500052) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500052_BHANSALI_ENGINEERING_POLYMERS_LTD..csv
+[BSE ERROR] Failed Tata Steel Bsl Ltd (500055): Inactive stock
+[BSE ERROR] Failed ADITYA BIRLA CHEMICALS (INDIA) LTD. (500057): Inactive stock
+[CSV] ✅ Updated BIHAR SPONGE IRON LTD. (500058) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500058_BIHAR_SPONGE_IRON_LTD..csv
+[CSV] ✅ Updated BINANI INDUSTRIES LTD. (500059) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500059_BINANI_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated Birla Cable Ltd (500060) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500060_Birla_Cable_Ltd.csv
+[CSV] ✅ Updated BLUE STAR LTD. (500067) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500067_BLUE_STAR_LTD..csv
+[CSV] ✅ Updated DISA INDIA LTD. (500068) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500068_DISA_INDIA_LTD..csv
+[CSV] ✅ Updated Quest Capital Markets Ltd (500069) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500069_Quest_Capital_Markets_Ltd.csv
+[CSV] ✅ Updated BPL LTD. (500074) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500074_BPL_LTD..csv
+[BSE ERROR] Failed Cable Corporation Of India Ltd. (500077): Inactive stock
+[CSV] ✅ Updated Oriental Aromatics Ltd (500078) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500078_Oriental_Aromatics_Ltd.csv
+[CSV] ✅ Updated CENTURY EXTRUSIONS LTD. (500083) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500083_CENTURY_EXTRUSIONS_LTD..csv
+[CSV] ✅ Updated CESC LTD. (500084) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500084_CESC_LTD..csv
+[CSV] ✅ Updated CHAMBAL FERTILISERS & CHEMICALS LTD. (500085) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500085_CHAMBAL_FERTILISERS_&_CHEMICALS_LTD..csv
+[CSV] ✅ Updated EXIDE INDUSTRIES LTD. (500086) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500086_EXIDE_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated CIPLA LTD. (500087) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500087_CIPLA_LTD..csv
+[CSV] ✅ Updated DIC INDIA LTD. (500089) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500089_DIC_INDIA_LTD..csv
+[BSE ERROR] Failed CRISIL LTD. (500092): 'NoneType' object has no attribute 'text'
+[CSV] ✅ Updated CG Power and Industrial Solutions Ltd (500093) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500093_CG_Power_and_Industrial_Solutions_Ltd.csv
+[BSE ERROR] Failed Wyeth Ltd. (500095): Inactive stock
+[CSV] ✅ Updated DABUR INDIA LTD. (500096) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500096_DABUR_INDIA_LTD..csv
+[CSV] ✅ Updated Dalmia Bharat Sugar and Industries Ltd (500097) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500097_Dalmia_Bharat_Sugar_and_Industries_Ltd.csv
+[CSV] ✅ Updated ARVIND LTD. (500101) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500101_ARVIND_LTD..csv
+[BSE ERROR] Failed BALLARPUR INDUSTRIES LTD. (500102): Suspended due to Procedural reasons
+[BSE ERROR] Failed BHARAT HEAVY ELECTRICALS LTD. (500103): 'NoneType' object has no attribute 'text'
+[CSV] ✅ Updated HINDUSTAN PETROLEUM CORPORATION LTD. (500104) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500104_HINDUSTAN_PETROLEUM_CORPORATION_LTD..csv
+[CSV] ✅ Updated IFCI LTD. (500106) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500106_IFCI_LTD..csv
+[CSV] ✅ Updated MAHANAGAR TELEPHONE NIGAM LTD. (500108) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500108_MAHANAGAR_TELEPHONE_NIGAM_LTD..csv
+[CSV] ✅ Updated MANGALORE REFINERY & PETROCHEMICALS LTD. (500109) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500109_MANGALORE_REFINERY_&_PETROCHEMICALS_LTD..csv
+[CSV] ✅ Updated CHENNAI PETROLEUM CORPORATION LTD. (500110) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500110_CHENNAI_PETROLEUM_CORPORATION_LTD..csv
+[BSE ERROR] Failed RELIANCE CAPITAL LTD. (500111): Inactive stock
+[CSV] ✅ Updated STATE BANK OF INDIA (500112) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500112_STATE_BANK_OF_INDIA.csv
+[CSV] ✅ Updated STEEL AUTHORITY OF INDIA LTD. (500113) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500113_STEEL_AUTHORITY_OF_INDIA_LTD..csv
+[CSV] ✅ Updated Titan Company Limited (500114) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500114_Titan_Company_Limited.csv
+[CSV] ✅ Updated IDBI BANK LTD. (500116) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500116_IDBI_BANK_LTD..csv
+[CSV] ✅ Updated DCW LTD. (500117) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500117_DCW_LTD..csv
+[CSV] ✅ Updated DHAMPUR SUGAR MILLS LTD. (500119) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500119_DHAMPUR_SUGAR_MILLS_LTD..csv
+[CSV] ✅ Updated DIAMINES & CHEMICALS LTD. (500120) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500120_DIAMINES_&_CHEMICALS_LTD..csv
+[CSV] ✅ Updated ELANTAS BECK INDIA LTD. (500123) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500123_ELANTAS_BECK_INDIA_LTD..csv
+[CSV] ✅ Updated DR.REDDY'S LABORATORIES LTD. (500124) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500124_DR.REDDY'S_LABORATORIES_LTD..csv
+[CSV] ✅ Updated E.I.D.-PARRY (INDIA) LTD. (500125) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500125_E.I.D.-PARRY_(INDIA)_LTD..csv
+[CSV] ✅ Updated Procter & Gamble Health Ltd (500126) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500126_Procter_&_Gamble_Health_Ltd.csv
+[CSV] ✅ Updated ELECTROSTEEL CASTINGS LTD. (500128) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500128_ELECTROSTEEL_CASTINGS_LTD..csv
+[BSE ERROR] Failed EMPEE SUGARS & CHEMICALS LTD. (500132): Suspended due to Penal reasons,Suspended due to non- payment of ALF dues
+[CSV] ✅ Updated ESAB INDIA LTD. (500133) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500133_ESAB_INDIA_LTD..csv
+[BSE ERROR] Failed ESSAR OIL LTD. (500134): Inactive stock
+[CSV] ✅ Updated EPL Ltd (500135) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500135_EPL_Ltd.csv
+[CSV] ✅ Updated ESTER INDUSTRIES LTD. (500136) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500136_ESTER_INDUSTRIES_LTD..csv
+[BSE ERROR] Failed Fedders Electric and Engineering Ltd (500139): Suspended due to Penal reasons,Suspended due to Procedural reasons
+[BSE ERROR] Failed FERRO ALLOYS CORPORATION LTD. (500141): Inactive stock
+[CSV] ✅ Updated FGP LTD. (500142) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500142_FGP_LTD..csv
+[CSV] ✅ Updated PH CAPITAL LTD. (500143) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500143_PH_CAPITAL_LTD..csv
+[CSV] ✅ Updated FINOLEX CABLES LTD. (500144) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500144_FINOLEX_CABLES_LTD..csv
+[BSE ERROR] Failed First Leasing Co.of India Ltd. (500145): Inactive stock
+[CSV] ✅ Updated John Cockerill India Ltd (500147) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500147_John_Cockerill_India_Ltd.csv
+[CSV] ✅ Updated UFLEX LTD. (500148) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500148_UFLEX_LTD..csv
+[CSV] ✅ Updated FOSECO INDIA LTD. (500150) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500150_FOSECO_INDIA_LTD..csv
+[CSV] ✅ Updated GOLDEN TOBACCO LTD. (500151) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500151_GOLDEN_TOBACCO_LTD..csv
+[CSV] ✅ Updated GANESH BENZOPLAST LTD. (500153) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500153_GANESH_BENZOPLAST_LTD..csv
+[BSE ERROR] Failed GARDEN SILK MILLS LTD. (500155): Inactive stock
+[CSV] ✅ Updated Metroglobal Limited (500159) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500159_Metroglobal_Limited.csv
+[CSV] ✅ Updated GTL LTD. (500160) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500160_GTL_LTD..csv
+[BSE ERROR] Failed PARRYS SUGAR INDUSTRIES LTD. (500162): Inactive stock
+[CSV] ✅ Updated GODFREY PHILLIPS INDIA LTD. (500163) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500163_GODFREY_PHILLIPS_INDIA_LTD..csv
+[CSV] ✅ Updated GODREJ INDUSTRIES LTD. (500164) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500164_GODREJ_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated KANSAI NEROLAC PAINTS LTD. (500165) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500165_KANSAI_NEROLAC_PAINTS_LTD..csv
+[CSV] ✅ Updated GOODRICKE GROUP LTD. (500166) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500166_GOODRICKE_GROUP_LTD..csv
+[CSV] ✅ Updated GOODYEAR INDIA LTD. (500168) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500168_GOODYEAR_INDIA_LTD..csv
+[CSV] ✅ Updated GTN INDUSTRIES LTD. (500170) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500170_GTN_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated GHCL LTD. (500171) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500171_GHCL_LTD..csv
+[CSV] ✅ Updated GFL Ltd (500173) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500173_GFL_Ltd.csv
+[CSV] ✅ Updated GUJARAT LEASE FINANCING LTD. (500174) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500174_GUJARAT_LEASE_FINANCING_LTD..csv
+[CSV] ✅ Updated HCL INFOSYSTEMS LTD. (500179) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500179_HCL_INFOSYSTEMS_LTD..csv
+[CSV] ✅ Updated HDFC Bank Ltd (500180) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500180_HDFC_Bank_Ltd.csv
+[CSV] ✅ Updated HERO MOTOCORP LTD. (500182) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500182_HERO_MOTOCORP_LTD..csv
+[CSV] ✅ Updated HFCL Ltd (500183) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500183_HFCL_Ltd.csv
+[CSV] ✅ Updated Himadri Speciality Chemical Ltd (500184) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500184_Himadri_Speciality_Chemical_Ltd.csv
+[CSV] ✅ Updated HINDUSTAN CONSTRUCTION CO.LTD. (500185) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500185_HINDUSTAN_CONSTRUCTION_CO.LTD..csv
+[CSV] ✅ Updated HINDUSTAN OIL EXPLORATION CO.LTD. (500186) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500186_HINDUSTAN_OIL_EXPLORATION_CO.LTD..csv
+[CSV] ✅ Updated Agi Greenpac Ltd (500187) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500187_Agi_Greenpac_Ltd.csv
+[CSV] ✅ Updated HINDUSTAN ZINC LTD. (500188) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500188_HINDUSTAN_ZINC_LTD..csv
+[CSV] ✅ Updated NDL Ventures Ltd (500189) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500189_NDL_Ventures_Ltd.csv
+[CSV] ✅ Updated HMT LTD. (500191) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500191_HMT_LTD..csv
+[CSV] ✅ Updated PRAG BOSIMI SYNTHETICS LTD. (500192) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500192_PRAG_BOSIMI_SYNTHETICS_LTD..csv
+[CSV] ✅ Updated HLV Ltd (500193) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500193_HLV_Ltd.csv
+[CSV] ✅ Updated I G PETROCHEMICALS LTD. (500199) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500199_I_G_PETROCHEMICALS_LTD..csv
+[CSV] ✅ Updated INDIA GLYCOLS LTD. (500201) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500201_INDIA_GLYCOLS_LTD..csv
+[CSV] ✅ Updated INDIA LEASE DEVELOPMENT LTD. (500202) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500202_INDIA_LEASE_DEVELOPMENT_LTD..csv
+[CSV] ✅ Updated Margo Finance Limited (500206) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500206_Margo_Finance_Limited.csv
+[CSV] ✅ Updated INDO RAMA SYNTHETICS (INDIA) LTD. (500207) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500207_INDO_RAMA_SYNTHETICS_(INDIA)_LTD..csv
+[BSE ERROR] Failed INFOSYS LTD. (500209): 'NoneType' object has no attribute 'text'
+[CSV] ✅ Updated INGERSOLL-RAND (INDIA) LTD. (500210) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500210_INGERSOLL-RAND_(INDIA)_LTD..csv
+[BSE ERROR] Failed INSILCO LTD. (500211): Suspended due to Procedural reasons
+[BSE ERROR] Failed INTEGRATED FINANCIAL SERVICES LTD. (500212): Inactive stock
+[CSV] ✅ Updated INTERNATIONAL TRAVEL HOUSE LTD. (500213) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500213_INTERNATIONAL_TRAVEL_HOUSE_LTD..csv
+[CSV] ✅ Updated ION EXCHANGE (INDIA) LTD. (500214) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500214_ION_EXCHANGE_(INDIA)_LTD..csv
+[CSV] ✅ Updated AGRO TECH FOODS LTD. (500215) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500215_AGRO_TECH_FOODS_LTD..csv
+[CSV] ✅ Updated JAIN IRRIGATION SYSTEMS LTD. (500219) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500219_JAIN_IRRIGATION_SYSTEMS_LTD..csv
+[CSV] ✅ Updated JASCH INDUSTRIES LTD. (500220) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500220_JASCH_INDUSTRIES_LTD..csv
+[BSE ERROR] Failed JCT ELECTRONICS LTD. (500222): Inactive stock
+[BSE ERROR] Failed JCT LTD. (500223): Suspended due to Penal reasons,Suspended due to non- payment of ALF dues
+[CSV] ✅ Updated JINDAL POLY FILMS LTD. (500227) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500227_JINDAL_POLY_FILMS_LTD..csv
+[CSV] ✅ Updated JSW STEEL LTD. (500228) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500228_JSW_STEEL_LTD..csv
+[BSE ERROR] Failed UMANG DAIRIES LTD. (500231): Suspended due to Procedural reasons
+[CSV] ✅ Updated KAJARIA CERAMICS LTD. (500233) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500233_KAJARIA_CERAMICS_LTD..csv
+[CSV] ✅ Updated KAKATIYA CEMENT SUGAR & INDUSTRIES LTD. (500234) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500234_KAKATIYA_CEMENT_SUGAR_&_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated KALYANI STEELS LTD. (500235) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500235_KALYANI_STEELS_LTD..csv
+[BSE ERROR] Failed Kanel Industries Limited (500236): Suspended due to Procedural reasons
+[CSV] ✅ Updated WHIRLPOOL OF INDIA LTD. (500238) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500238_WHIRLPOOL_OF_INDIA_LTD..csv
+[CSV] ✅ Updated KG DENIM LTD. (500239) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500239_KG_DENIM_LTD..csv
+[CSV] ✅ Updated KINETIC ENGINEERING LTD. (500240) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500240_KINETIC_ENGINEERING_LTD..csv
+[CSV] ✅ Updated KIRLOSKAR BROTHERS LTD. (500241) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500241_KIRLOSKAR_BROTHERS_LTD..csv
+[CSV] ✅ Updated Kirloskar Industries Ltd (500243) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500243_Kirloskar_Industries_Ltd.csv
+[CSV] ✅ Updated KIRLOSKAR FERROUS INDUSTRIES LTD. (500245) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500245_KIRLOSKAR_FERROUS_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated ENVAIR ELECTRODYNE LTD. (500246) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500246_ENVAIR_ELECTRODYNE_LTD..csv
+[CSV] ✅ Updated KOTAK MAHINDRA BANK LTD. (500247) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500247_KOTAK_MAHINDRA_BANK_LTD..csv
+[CSV] ✅ Updated Krishna Filament Industries Ltd (500248) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500248_Krishna_Filament_Industries_Ltd.csv
+[CSV] ✅ Updated KSB Ltd (500249) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500249_KSB_Ltd.csv
+[CSV] ✅ Updated L.G.BALAKRISHNAN & BROS.LTD. (500250) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500250_L.G.BALAKRISHNAN_&_BROS.LTD..csv
+[CSV] ✅ Updated TRENT LTD. (500251) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500251_TRENT_LTD..csv
+[CSV] ✅ Updated LAKSHMI MACHINE WORKS LTD. (500252) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500252_LAKSHMI_MACHINE_WORKS_LTD..csv
+[CSV] ✅ Updated LIC HOUSING FINANCE LTD. (500253) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500253_LIC_HOUSING_FINANCE_LTD..csv
+[BSE ERROR] Failed UTTAM VALUE STEELS LTD. (500254): Inactive stock
+[BSE ERROR] Failed LML LTD. (500255): Inactive stock
+[BSE ERROR] Failed LOK HOUSING & CONSTRUCTIONS LTD. (500256): Inactive stock
+[CSV] ✅ Updated LUPIN LTD. (500257) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500257_LUPIN_LTD..csv
+[CSV] ✅ Updated LYKA LABS LTD. (500259) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500259_LYKA_LABS_LTD..csv
+[BSE ERROR] Failed The Ramco Cements Limited (500260): 'NoneType' object has no attribute 'text'
+[CSV] ✅ Updated MAFATLAL INDUSTRIES LTD. (500264) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500264_MAFATLAL_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated MAHARASHTRA SEAMLESS LTD. (500265) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500265_MAHARASHTRA_SEAMLESS_LTD..csv
+[CSV] ✅ Updated MAHARASHTRA SCOOTERS LTD. (500266) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500266_MAHARASHTRA_SCOOTERS_LTD..csv
+[CSV] ✅ Updated MAJESTIC AUTO LTD. (500267) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500267_MAJESTIC_AUTO_LTD..csv
+[CSV] ✅ Updated MANALI PETROCHEMICAL LTD. (500268) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500268_MANALI_PETROCHEMICAL_LTD..csv
+[CSV] ✅ Updated Max Financial Services Ltd (500271) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500271_Max_Financial_Services_Ltd.csv
+[BSE ERROR] Failed MESCO PHARMACEUTICALS LTD. (500274): Inactive stock
+[CSV] ✅ Updated MID INDIA INDUSTRIES LTD. (500277) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500277_MID_INDIA_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated MIRC ELECTRONICS LTD. (500279) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500279_MIRC_ELECTRONICS_LTD..csv
+[CSV] ✅ Updated CENTURY ENKA LTD. (500280) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500280_CENTURY_ENKA_LTD..csv
+[CSV] ✅ Updated LORDS CHLORO ALKALI LTD. (500284) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500284_LORDS_CHLORO_ALKALI_LTD..csv
+[CSV] ✅ Updated SPICEJET LTD. (500285) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500285_SPICEJET_LTD..csv
+[CSV] ✅ Updated MOREPEN LABORATORIES LTD. (500288) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500288_MOREPEN_LABORATORIES_LTD..csv
+[CSV] ✅ Updated MRF LTD. (500290) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500290_MRF_LTD..csv
+[CSV] ✅ Updated HEIDELBERGCEMENT INDIA LTD. (500292) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500292_HEIDELBERGCEMENT_INDIA_LTD..csv
+[CSV] ✅ Updated NCC Limited (500294) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500294_NCC_Limited.csv
+[CSV] ✅ Updated Vedanta Limited (500295) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500295_Vedanta_Limited.csv
+[CSV] ✅ Updated NAHAR SPINNING MILLS LTD. (500296) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500296_NAHAR_SPINNING_MILLS_LTD..csv
+[CSV] ✅ Updated NATIONAL PEROXIDE LTD. (500298) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500298_NATIONAL_PEROXIDE_LTD..csv
+[CSV] ✅ Updated GRASIM INDUSTRIES LTD. (500300) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500300_GRASIM_INDUSTRIES_LTD..csv
+[BSE ERROR] Failed NEPC INDIA LTD. (500301): Inactive stock
+[BSE ERROR] Failed PIRAMAL ENTERPRISES LTD. (500302): Suspended due to Procedural reasons
+[BSE ERROR] Failed ADITYA BIRLA NUVO LTD. (500303): Inactive stock
+[CSV] ✅ Updated NIIT LTD. (500304) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500304_NIIT_LTD..csv
+[CSV] ✅ Updated JAYKAY ENTERPRISES LTD. (500306) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500306_JAYKAY_ENTERPRISES_LTD..csv
+[CSV] ✅ Updated NIRLON LTD. (500307) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500307_NIRLON_LTD..csv
+[BSE ERROR] Failed Novopan Industries Ltd. (500310): Inactive stock
+[CSV] ✅ Updated Oil and Natural Gas Corporation Ltd (500312) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500312_Oil_and_Natural_Gas_Corporation_Ltd.csv
+[CSV] ✅ Updated OIL COUNTRY TUBULAR LTD. (500313) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500313_OIL_COUNTRY_TUBULAR_LTD..csv
+[CSV] ✅ Updated ORIENTAL HOTELS LTD. (500314) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500314_ORIENTAL_HOTELS_LTD..csv
+[BSE ERROR] Failed ORIENTAL BANK OF COMMERCE (500315): Inactive stock
+[CSV] ✅ Updated OSWAL AGRO MILLS LTD. (500317) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500317_OSWAL_AGRO_MILLS_LTD..csv
+[BSE ERROR] Failed Oswal Spinning & Weaving Mills Ltd. (500318): Inactive stock
+[CSV] ✅ Updated INDIAN SUCROSE LTD. (500319) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500319_INDIAN_SUCROSE_LTD..csv
+[CSV] ✅ Updated PANYAM CEMENTS & MINERAL INDUSTRIES LTD. (500322) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500322_PANYAM_CEMENTS_&_MINERAL_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated RELIANCE INDUSTRIES LTD. (500325) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500325_RELIANCE_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated Pil Italica Lifestyle Ltd (500327) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500327_Pil_Italica_Lifestyle_Ltd.csv
+[BSE ERROR] Failed PENTAMEDIA GRAPHICS LTD. (500329): Inactive stock
+[BSE ERROR] Failed RAYMOND LTD. (500330): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[BSE ERROR] Failed PIDILITE INDUSTRIES LTD. (500331): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500331 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F0105310>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed PIX TRANSMISSIONS LTD. (500333): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500333 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F097FD50>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed BIRLA CORPORATION LTD. (500335): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500335 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F0941550>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed SURYA ROSHNI LTD. (500336): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500336 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F0104850>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed PRIME SECURITIES LTD. (500337): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500337 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F07A9190>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed Prism Johnson Ltd (500338): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500338 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F097D390>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed Rain Industries Ltd (500339): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500339 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F03F0B50>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed AMJ Land Holdings Ltd (500343): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500343 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F03F2490>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[BSE ERROR] Failed PUNJAB COMMUNICATIONS LTD. (500346): HTTPSConnectionPool(host='m.bseindia.com', port=443): Max retries exceeded with url: /StockReach.aspx?scripcd=500346 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x00000268F03F00D0>: Failed to resolve 'm.bseindia.com' ([Errno 11001] getaddrinfo failed)"))
+[CSV] ✅ Updated RSWM LTD. (500350) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500350_RSWM_LTD..csv
+[CSV] ✅ Updated RAJSHREE SUGARS & CHEMICALS LTD. (500354) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500354_RAJSHREE_SUGARS_&_CHEMICALS_LTD..csv
+[CSV] ✅ Updated RALLIS INDIA LTD. (500355) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500355_RALLIS_INDIA_LTD..csv
+[CSV] ✅ Updated SHREE RAMA NEWSPRINT LTD. (500356) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500356_SHREE_RAMA_NEWSPRINT_LTD..csv
+[CSV] ✅ Updated RAMA PAPER MILLS LTD. (500357) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500357_RAMA_PAPER_MILLS_LTD..csv
+[CSV] ✅ Updated RAMA PETROCHEMICALS LTD. (500358) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500358_RAMA_PETROCHEMICALS_LTD..csv
+[BSE ERROR] Failed Ranbaxy Laboratories Ltd. (500359): Inactive stock
+[CSV] ✅ Updated RAPICUT CARBIDES LTD. (500360) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500360_RAPICUT_CARBIDES_LTD..csv
+[BSE ERROR] Failed Welspun Specialty Solutions Ltd (500365): 'NoneType' object has no attribute 'text'
+[CSV] ✅ Updated ROLTA INDIA LTD. (500366) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500366_ROLTA_INDIA_LTD..csv
+[CSV] ✅ Updated RUBFILA INTERNATIONAL LTD. (500367) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500367_RUBFILA_INTERNATIONAL_LTD..csv
+[CSV] ✅ Updated Patanjali Foods Ltd (500368) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500368_Patanjali_Foods_Ltd.csv
+[BSE ERROR] Failed SALORA INTERNATIONAL LTD. (500370): 'NoneType' object has no attribute 'text'
+[BSE ERROR] Failed SAMTEL INDIA LTD. (500371): Suspended due to Penal reasons
+[BSE ERROR] Failed SAMTEL COLOR LTD. (500372): Inactive stock
+[CSV] ✅ Updated JINDAL SAW LTD. (500378) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500378_JINDAL_SAW_LTD..csv
+[CSV] ✅ Updated JK LAKSHMI CEMENT LTD. (500380) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500380_JK_LAKSHMI_CEMENT_LTD..csv
+[CSV] ✅ Updated SHREE CEMENT LTD. (500387) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500387_SHREE_CEMENT_LTD..csv
+[CSV] ✅ Updated SHREE KRISHNA PAPER MILLS & INDUSTRIES LTD. (500388) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500388_SHREE_KRISHNA_PAPER_MILLS_&_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated RELIANCE INFRASTRUCTURE LTD. (500390) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500390_RELIANCE_INFRASTRUCTURE_LTD..csv
+[BSE ERROR] Failed SOLID CARBIDE TOOLS LTD. (500394): Inactive stock
+[CSV] ✅ Updated STEELCO GUJARAT LTD. (500399) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500399_STEELCO_GUJARAT_LTD..csv
+[BSE ERROR] Failed TATA POWER CO.LTD. (500400): 'NoneType' object has no attribute 'text'
+[CSV] ✅ Updated SPML Infra Limited (500402) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500402_SPML_Infra_Limited.csv
+[CSV] ✅ Updated SUNDRAM FASTENERS LTD. (500403) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500403_SUNDRAM_FASTENERS_LTD..csv
+[CSV] ✅ Updated SUNFLAG IRON & STEEL CO.LTD. (500404) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500404_SUNFLAG_IRON_&_STEEL_CO.LTD..csv
+[CSV] ✅ Updated SUPREME PETROCHEM LTD. (500405) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500405_SUPREME_PETROCHEM_LTD..csv
+[CSV] ✅ Updated SWARAJ ENGINES LTD. (500407) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500407_SWARAJ_ENGINES_LTD..csv
+[CSV] ✅ Updated TATA ELXSI LTD. (500408) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500408_TATA_ELXSI_LTD..csv
+[CSV] ✅ Updated ACC LTD. (500410) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500410_ACC_LTD..csv
+[CSV] ✅ Updated THERMAX LTD. (500411) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500411_THERMAX_LTD..csv
+[CSV] ✅ Updated THIRUMALAI CHEMICALS LTD. (500412) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500412_THIRUMALAI_CHEMICALS_LTD..csv
+[CSV] ✅ Updated THOMAS COOK (INDIA) LTD. (500413) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500413_THOMAS_COOK_(INDIA)_LTD..csv
+[CSV] ✅ Updated TIMEX GROUP INDIA LTD. (500414) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500414_TIMEX_GROUP_INDIA_LTD..csv
+[CSV] ✅ Updated TOKYO PLAST INTERNATIONAL LTD. (500418) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500418_TOKYO_PLAST_INTERNATIONAL_LTD..csv
+[CSV] ✅ Updated TORRENT PHARMACEUTICALS LTD. (500420) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500420_TORRENT_PHARMACEUTICALS_LTD..csv
+[CSV] ✅ Updated TRANSCHEM LTD. (500422) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500422_TRANSCHEM_LTD..csv
+[CSV] ✅ Updated AMBUJA CEMENTS LTD. (500425) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500425_AMBUJA_CEMENTS_LTD..csv
+[CSV] ✅ Updated UTL Industries Limited (500426) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500426_UTL_Industries_Limited.csv
+[CSV] ✅ Updated UNIPHOS ENTERPRISES LTD. (500429) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500429_UNIPHOS_ENTERPRISES_LTD..csv
+[CSV] ✅ Updated VARDHMAN HOLDINGS LTD. (500439) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500439_VARDHMAN_HOLDINGS_LTD..csv
+[CSV] ✅ Updated HINDALCO INDUSTRIES LTD. (500440) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500440_HINDALCO_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated WEST COAST PAPER MILLS LTD. (500444) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500444_WEST_COAST_PAPER_MILLS_LTD..csv
+[CSV] ✅ Updated HINDUSTAN ORGANIC CHEMICALS LTD. (500449) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500449_HINDUSTAN_ORGANIC_CHEMICALS_LTD..csv
+[CSV] ✅ Updated MPIL CORPORATION LTD. (500450) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500450_MPIL_CORPORATION_LTD..csv
+[CSV] ✅ Updated PASUPATI ACRYLON LTD. (500456) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500456_PASUPATI_ACRYLON_LTD..csv
+[CSV] ✅ Updated Kore Foods Ltd (500458) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500458_Kore_Foods_Ltd.csv
+[CSV] ✅ Updated PROCTER & GAMBLE HYGIENE & HEALTH CARE LTD. (500459) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500459_PROCTER_&_GAMBLE_HYGIENE_&_HEALTH_CARE_LTD..csv
+[CSV] ✅ Updated MUKAND LTD. (500460) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500460_MUKAND_LTD..csv
+[CSV] ✅ Updated Black Box Ltd (500463) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500463_Black_Box_Ltd.csv
+[CSV] ✅ Updated Ucal  Ltd (500464) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500464_Ucal__Ltd.csv
+[BSE ERROR] Failed Varun Shipping Co.ltd. (500465): Suspended due to Procedural reasons,Suspended due to non- payment of ALF dues
+[CSV] ✅ Updated HARRISONS MALAYALAM LTD. (500467) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500467_HARRISONS_MALAYALAM_LTD..csv
+[CSV] ✅ Updated FEDERAL BANK LTD. (500469) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500469_FEDERAL_BANK_LTD..csv
+[CSV] ✅ Updated TATA STEEL LTD. (500470) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500470_TATA_STEEL_LTD..csv
+[CSV] ✅ Updated SKF India Ltd (500472) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500472_SKF_India_Ltd.csv
+[CSV] ✅ Updated ASHOK LEYLAND LTD. (500477) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500477_ASHOK_LEYLAND_LTD..csv
+[CSV] ✅ Updated CUMMINS INDIA LTD. (500480) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500480_CUMMINS_INDIA_LTD..csv
+[CSV] ✅ Updated TATA COMMUNICATIONS LTD. (500483) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500483_TATA_COMMUNICATIONS_LTD..csv
+[CSV] ✅ Updated ABBOTT INDIA LTD. (500488) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500488_ABBOTT_INDIA_LTD..csv
+[CSV] ✅ Updated BAJAJ HOLDINGS & INVESTMENT LTD. (500490) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500490_BAJAJ_HOLDINGS_&_INVESTMENT_LTD..csv
+[CSV] ✅ Updated BHARAT FORGE LTD. (500493) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500493_BHARAT_FORGE_LTD..csv
+[CSV] ✅ Updated Escorts Kubota Ltd (500495) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500495_Escorts_Kubota_Ltd.csv
+[CSV] ✅ Updated HINDUSTAN MOTORS LTD. (500500) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500500_HINDUSTAN_MOTORS_LTD..csv
+[CSV] ✅ Updated LARSEN & TOUBRO LTD. (500510) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500510_LARSEN_&_TOUBRO_LTD..csv
+[CSV] ✅ Updated MAHINDRA & MAHINDRA LTD. (500520) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500520_MAHINDRA_&_MAHINDRA_LTD..csv
+[CSV] ✅ Updated BOSCH LTD. (500530) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500530_BOSCH_LTD..csv
+[CSV] ✅ Updated PREMIER LTD. (500540) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500540_PREMIER_LTD..csv
+[CSV] ✅ Updated BHARAT PETROLEUM CORPORATION LTD. (500547) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500547_BHARAT_PETROLEUM_CORPORATION_LTD..csv
+[CSV] ✅ Updated SIEMENS LTD. (500550) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500550_SIEMENS_LTD..csv
+[CSV] ✅ Updated TATA MOTORS LTD. (500570) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500570_TATA_MOTORS_LTD..csv
+[CSV] ✅ Updated VOLTAS LTD. (500575) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500575_VOLTAS_LTD..csv
+[CSV] ✅ Updated GREAT EASTERN SHIPPING CO.LTD. (500620) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500620_GREAT_EASTERN_SHIPPING_CO.LTD..csv
+[BSE ERROR] Failed ESSAR PORTS LTD. (500630): Inactive stock
+[CSV] ✅ Updated DEEPAK FERTILISERS & PETROCHEMICALS CORPORATION LTD. (500645) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500645_DEEPAK_FERTILISERS_&_PETROCHEMICALS_CORPORATION_LTD..csv
+[CSV] ✅ Updated EXCEL INDUSTRIES LTD. (500650) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500650_EXCEL_INDUSTRIES_LTD..csv
+[CSV] ✅ Updated Garware Hi-Tech Films Ltd (500655) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500655_Garware_Hi-Tech_Films_Ltd.csv
+[CSV] ✅ Updated GLAXOSMITHKLINE PHARMACEUTICALS LTD. (500660) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500660_GLAXOSMITHKLINE_PHARMACEUTICALS_LTD..csv
+[CSV] ✅ Updated GUJARAT NARMADA VALLEY FERTILIZERS & CHEMICALS LTD. (500670) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500670_GUJARAT_NARMADA_VALLEY_FERTILIZERS_&_CHEMICALS_LTD..csv
+[CSV] ✅ Updated NOVARTIS INDIA LTD. (500672) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500672_NOVARTIS_INDIA_LTD..csv
+[CSV] ✅ Updated Sanofi India Ltd (500674) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500674_Sanofi_India_Ltd.csv
+[BSE ERROR] Failed GLAXOSMITHKLINE CONSUMER HEALTHCARE LTD. (500676): Inactive stock
+[CSV] ✅ Updated PFIZER LTD. (500680) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500680_PFIZER_LTD..csv
+[CSV] ✅ Updated GUJARAT STATE FERTILIZERS & CHEMICALS LTD. (500690) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500690_GUJARAT_STATE_FERTILIZERS_&_CHEMICALS_LTD..csv
+[CSV] ✅ Updated HINDUSTAN UNILEVER LTD. (500696) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500696_HINDUSTAN_UNILEVER_LTD..csv
+[CSV] ✅ Updated Akzo Nobel India Limited (500710) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500710_Akzo_Nobel_India_Limited.csv
+[CSV] ✅ Updated NOCIL LTD. (500730) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500730_NOCIL_LTD..csv
+[CSV] ✅ Updated TATA CHEMICALS LTD. (500770) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500770_TATA_CHEMICALS_LTD..csv
+[CSV] ✅ Updated TAMILNADU PETROPRODUCTS LTD. (500777) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500777_TAMILNADU_PETROPRODUCTS_LTD..csv
+[CSV] ✅ Updated Zuari Industries Ltd (500780) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500780_Zuari_Industries_Ltd.csv
+[CSV] ✅ Updated NESTLE INDIA LTD. (500790) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500790_NESTLE_INDIA_LTD..csv
+[CSV] ✅ Updated Tata Consumer Products Ltd (500800) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500800_Tata_Consumer_Products_Ltd.csv
+[CSV] ✅ Updated ASIAN PAINTS LTD. (500820) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500820_ASIAN_PAINTS_LTD..csv
+[CSV] ✅ Updated BRITANNIA INDUSTRIES LTD. (500825) → D:\projects\FinBloom\Project\finbloom_data_module_Final\data\structured\intraday\500825_BRITANNIA_INDUSTRIES_LTD..csv
+$500002.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500003.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500010.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500024.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500029.BO: possibly delisted; no price data found  (period=1y)
+$500030.BO: possibly delisted; no price data found  (period=1y)
+$500032.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500033.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500038.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500040.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500042.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500046.BO: possibly delisted; no price data found  (period=1y)
+$500048.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500049.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500052.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500055.BO: possibly delisted; no price data found  (period=1y)
+$500057.BO: possibly delisted; no price data found  (period=1y)
+$500074.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500077.BO: possibly delisted; no price data found  (period=1y)
+$500078.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500084.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500086.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500087.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500092.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 500095.BO"}}}
+$500095.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500096.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500101.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500103.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500106.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500108.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500109.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500110.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500111.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500113.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500114.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500116.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500117.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500120.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500124.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500125.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500126.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500133.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 500134.BO"}}}
+$500134.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+$500135.BO: possibly delisted; no price data found  (period=1y) (Yahoo error = "No data found, symbol may be delisted")
+
+--- Started at 2025-11-13 13:44:31.876911 ---

@@ -1,0 +1,10 @@
+{
+  "project_name": "FinBloom Agent",
+  "data_paths": {
+    "structured_intraday": "D:/projects/FinBloom/Project/finbloom_data_module_Final/data/structured/intraday",
+    "structured_historical": "D:/projects/FinBloom/Project/finbloom_data_module_Final/data/structured/historical",
+    "unstructured": "D:/projects/FinBloom/Project/finbloom_data_module_Final/data/unstructured"
+  },
+  "gemini_model": "gemini-2.5-flash",
+  "max_context_length": 8192
+}

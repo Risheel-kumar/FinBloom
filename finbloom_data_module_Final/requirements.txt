@@ -1,0 +1,14 @@
+pandas
+sqlalchemy
+psycopg2-binary
+nsepython
+bsedata
+yfinance
+apscheduler
+feedparser
+newspaper3k
+requests
+schedule
+beautifulsoup4
+lxml
+lxml_html_clean

@@ -1,0 +1,7 @@
+{
+  "name": "FinBloom",
+  "description": "An AI-powered financial assistant that uses real-time stock data and a large language model to help users with financial insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

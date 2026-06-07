@@ -1,0 +1,18 @@
+[
+  {
+    "id": "22e28ab8-4877-4fde-b484-e51a30455b76",
+    "name": "Voore Risheel Kumar",
+    "email": "risheelkumar1@gmail.com",
+    "password": "$2b$12$m.HqqYFxHZjohkdtwvJAi.n9IcSt4hknOpeu260B2tx/3TovHRbBa",
+    "avatar": "https://picsum.photos/seed/risheelkumar1@gmail.com/200/200",
+    "joinDate": "2025-11-12"
+  },
+  {
+    "id": "ba609146-7d2b-40e0-8f98-058d0fd7b0de",
+    "name": "Risheel Kumar",
+    "email": "156risheel@gmail.com",
+    "password": "$2b$12$v/eAZhbfPiWfrqyhcyaHPeCQfpGzWGlQRt0AELDzOLp9CnzcGvBtG",
+    "avatar": "https://picsum.photos/seed/156risheel@gmail.com/200/200",
+    "joinDate": "2026-05-12"
+  }
+]
